@@ -48,3 +48,9 @@ Retrieve Relevant PDF Chunks
 Send Context to Groq LLM
     ↓
 Generate Answer
+
+
+## 👥 Contributors
+
+- Gulafshan24 — Project development and integration
+- AafiyaSamreenM — Project development, testing and documentation
